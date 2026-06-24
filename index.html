@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rajwada Kitchen | Authentic Indori Taste</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@400;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Playfair+Display:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#faf3e8",
+                        "secondary": "#795900",
+                        "on-surface": "#1e1b15",
+                        "on-secondary-fixed": "#261a00",
+                        "inverse-surface": "#333029",
+                        "surface-variant": "#e8e2d7",
+                        "on-tertiary-fixed-variant": "#773124",
+                        "on-background": "#1e1b15",
+                        "primary": "#a03c00",
+                        "surface-dim": "#e0d9cf",
+                        "on-primary-fixed-variant": "#7d2d00",
+                        "tertiary-fixed": "#ffdad3",
+                        "on-tertiary-container": "#fffbff",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#fffbff",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#ffdbcd",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#ffb596",
+                        "inverse-primary": "#ffb596",
+                        "secondary-fixed-dim": "#f6be39",
+                        "on-primary-fixed": "#360f00",
+                        "surface-container": "#f4ede2",
+                        "surface-container-highest": "#e8e2d7",
+                        "background": "#fff8ef",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#f7f0e5",
+                        "on-tertiary-fixed": "#3d0601",
+                        "surface-container-high": "#eee7dc",
+                        "on-secondary-container": "#715300",
+                        "tertiary": "#924536",
+                        "on-surface-variant": "#594238",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ffb4a5",
+                        "outline": "#8d7166",
+                        "secondary-fixed": "#ffdfa0",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#e1c0b3",
+                        "on-secondary-fixed-variant": "#5c4300",
+                        "surface": "#fff8ef",
+                        "surface-bright": "#fff8ef",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-container": "#b05d4d",
+                        "surface-tint": "#a43e00",
+                        "secondary-container": "#ffc641",
+                        "primary-container": "#c84d00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "container-max": "1280px",
+                        "section-gap": "120px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "label-md": ["Montserrat"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-md": ["Montserrat"],
+                        "body-lg": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-nav {
+            background: rgba(255, 248, 239, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .marigold-overlay {
+            background-image: radial-gradient(circle at center, transparent 0%, rgba(160, 60, 0, 0.03) 100%);
+            pointer-events: none;
+        }
+        .gold-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #D4A017, transparent);
+            opacity: 0.4;
+        }
+        .text-glow {
+            text-shadow: 0 4px 12px rgba(160, 60, 0, 0.3);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- Navbar -->
+<nav class="fixed top-0 left-0 w-full z-[100] glass-nav border-b border-outline-variant/40">
+<div class="max-w-container-max mx-auto px-margin-desktop h-20 flex justify-between items-center">
+<div class="font-headline-md text-headline-md font-bold text-primary tracking-tight">RAJWADA KITCHEN</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#menu">Flavors</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#about">Heritage</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#gallery">Gallery</a>
+<a class="bg-primary text-on-primary px-6 py-2.5 rounded-xl font-label-md text-label-md active:scale-95 transition-all shadow-sm hover:shadow-md" href="#reserve">Order Now</a>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined text-[32px]">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA5lFO0iQhCZL2bn1_KnDBTO9q0BAY_IhjR8qQGO0cJPbeboR-JXhbNK_GjipFtQ33ow99G1pqL6WzwznvaAKj6RmLO2pnciXGzTq_JPcPIuFvccdPRMdJq3sO7i8Cl_YkhYNZn6cZS_7vrGPQ8WRvLbW1TiNXJ1-TC8o35X-E2CPE13hRj_uCfAdvo9vpWmb-4APBU6d-tVVD9ykmkW2NCDiqUdLbccKLRJckzIncIsiqW4KcRX3RxZ7OlXk_gxJlPjKeFwwFL4Gk')">
+<div class="absolute inset-0 bg-black/40"></div>
+</div>
+<div class="absolute inset-0 marigold-overlay"></div>
+<div class="relative z-10 text-center px-margin-mobile">
+<h1 class="font-display-lg text-display-lg text-on-primary-container mb-4 text-glow">Asli Indore Ka Swad</h1>
+<p class="font-body-lg text-body-lg text-on-primary-container/90 max-w-2xl mx-auto mb-10">Where every bite tells the story of a city rich in culture and culinary tradition.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a class="bg-primary text-on-primary px-10 py-4 rounded-xl font-label-md text-label-md hover:bg-primary-container transition-all shadow-lg active:scale-95" href="#menu">Explore Menu</a>
+<a class="border-2 border-primary text-on-primary px-10 py-4 rounded-xl font-label-md text-label-md hover:bg-primary/10 transition-all active:scale-95" href="#reserve">Reserve a Table</a>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-symbols-outlined text-white text-[40px]">keyboard_double_arrow_down</span>
+</div>
+</header>
+<!-- About Strip -->
+<section class="bg-on-surface py-16" id="about">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter text-center">
+<div class="p-8 group hover:translate-y-[-8px] transition-transform duration-300">
+<span class="material-symbols-outlined text-secondary-fixed text-[48px] mb-4" style="font-variation-settings: 'FILL' 1;">history_edu</span>
+<h3 class="font-headline-md text-[24px] text-primary-fixed mb-2">Since 1987</h3>
+<p class="text-surface-variant/70 font-body-md">Preserving the culinary legacy of the Holkar era for decades.</p>
+</div>
+<div class="p-8 group hover:translate-y-[-8px] transition-transform duration-300">
+<span class="material-symbols-outlined text-secondary-fixed text-[48px] mb-4" style="font-variation-settings: 'FILL' 1;">restaurant_menu</span>
+<h3 class="font-headline-md text-[24px] text-primary-fixed mb-2">25+ Authentic Dishes</h3>
+<p class="text-surface-variant/70 font-body-md">Curated selection of Indore's most beloved street food and mains.</p>
+</div>
+<div class="p-8 group hover:translate-y-[-8px] transition-transform duration-300">
+<span class="material-symbols-outlined text-secondary-fixed text-[48px] mb-4" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<h3 class="font-headline-md text-[24px] text-primary-fixed mb-2">Heart of Indore</h3>
+<p class="text-surface-variant/70 font-body-md">Located right where the vibe of Sarafa and Chhappan meets.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Signature Dishes -->
+<section class="py-section-gap relative" id="menu">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<span class="text-primary font-label-md uppercase tracking-widest block mb-4">Our Specialties</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Signature Malwa Flavors</h2>
+<div class="gold-divider w-24 mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all group">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A macro close-up of traditional Indori Poha topped with vibrant sev, pomegranate seeds, and fresh coriander, accompanied by golden spiraled Jalebi. The warm saffron and yellow tones dominate the composition under soft, natural light, creating an inviting and heritage-focused aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5lFO0iQhCZL2bn1_KnDBTO9q0BAY_IhjR8qQGO0cJPbeboR-JXhbNK_GjipFtQ33ow99G1pqL6WzwznvaAKj6RmLO2pnciXGzTq_JPcPIuFvccdPRMdJq3sO7i8Cl_YkhYNZn6cZS_7vrGPQ8WRvLbW1TiNXJ1-TC8o35X-E2CPE13hRj_uCfAdvo9vpWmb-4APBU6d-tVVD9ykmkW2NCDiqUdLbccKLRJckzIncIsiqW4KcRX3RxZ7OlXk_gxJlPjKeFwwFL4Gk"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-headline-md text-[20px] text-primary">Poha Jalebi</h4>
+<span class="text-secondary font-bold">₹149</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-sm mb-4">A classic Indori breakfast that blends spicy, sweet, and tangy flavors in every bite.</p>
+<button class="w-full py-2 border border-primary text-primary rounded-lg font-label-md hover:bg-primary hover:text-white transition-colors">Add to Plate</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all group">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A detailed overhead shot of a traditional brass thali containing golden, ghee-dripping Bafla balls, a rich lentil dal, and sweet churma. The lighting is warm and ambient, highlighting the textures of the slow-cooked wheat and the golden sheen of pure ghee in a rustic setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR8F7Gzy4JGfA28_fXLXnRd175cf7MAPgpo12SZUtvVScy-UvGpKhnJu5858OGdyCld273S3Fhiirr9mQ1BJiWhxTW3FnDyLagVHH1VMJTqv3prfsnVs2dOFHoBG46THv09TQu-wYcLGHCNckxSOIsAIOxOukzGd7uz3x0z8Nr3EBYTJdMClO7pj9WoTrhUDZCN5SMlrZrLlWHQtfBkjZvCaU37T5SsNhTnx0t3j6CgKtyE43WDSFCXMuLlBnTn1_UD1La-atNlLI"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-headline-md text-[20px] text-primary">Dal Bafla</h4>
+<span class="text-secondary font-bold">₹349</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-sm mb-4">Slow-cooked wheat balls served with aromatic dal and a generous dollop of pure ghee.</p>
+<button class="w-full py-2 border border-primary text-primary rounded-lg font-label-md hover:bg-primary hover:text-white transition-colors">Add to Plate</button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all group">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close up of crispy golden-brown Garadu pieces sprinkled with special spicy chaat masala and lemon juice. The steam rises gently, and the background is a warm, rustic wooden surface, perfectly capturing the winter street food vibe of Indore." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5lFO0iQhCZL2bn1_KnDBTO9q0BAY_IhjR8qQGO0cJPbeboR-JXhbNK_GjipFtQ33ow99G1pqL6WzwznvaAKj6RmLO2pnciXGzTq_JPcPIuFvccdPRMdJq3sO7i8Cl_YkhYNZn6cZS_7vrGPQ8WRvLbW1TiNXJ1-TC8o35X-E2CPE13hRj_uCfAdvo9vpWmb-4APBU6d-tVVD9ykmkW2NCDiqUdLbccKLRJckzIncIsiqW4KcRX3RxZ7OlXk_gxJlPjKeFwwFL4Gk"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-headline-md text-[20px] text-primary">Garadu Chaat</h4>
+<span class="text-secondary font-bold">₹199</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-sm mb-4">Crispy, spicy deep-fried yam chunks—a signature Indori winter treat that warms the soul.</p>
+<button class="w-full py-2 border border-primary text-primary rounded-lg font-label-md hover:bg-primary hover:text-white transition-colors">Add to Plate</button>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all group">
+<div class="h-64 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Elegant presentation of Mawa Bati, dark golden deep-fried dumplings stuffed with nuts and soaked in sugar syrup, garnished with silver foil and saffron strands. The style is royal and opulent, utilizing high-quality food photography with a warm, cream background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCI8-oqpqKeYvGwuCKsV2ECCDDDwvA2PIWykItE4ZEcvvImajM3LzMmqZIV834exzXaAx2qJckn6-Hdt8HUma1s5rpB5ozGiy1Sbeh7YSXkFwYiTBX93DNp4mQun0Fx7BDLeRVN52-tRyd7NE-btqbRKuBEqXszo3nKyhfqj11Dsaes5d5R0BE8Mz63tR67Ijopd1IYsftkKvtUQoO-gtJQpBWVKJzBqX-3-vTuCTwuw6VOR0o5QDkw3M4KdKK3hZBKMxBhu4Up-_8"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-headline-md text-[20px] text-primary">Mawa Bati</h4>
+<span class="text-secondary font-bold">₹129</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-sm mb-4">A royal Malwa dessert, rich dumplings filled with nuts and dipped in fragrant saffron syrup.</p>
+<button class="w-full py-2 border border-primary text-primary rounded-lg font-label-md hover:bg-primary hover:text-white transition-colors">Add to Plate</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="bg-surface-container py-section-gap overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="w-full lg:w-1/2 relative">
+<div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="Interior of a luxury Indori restaurant showcasing traditional Malwa architecture with arched doorways, warm terracotta walls, and majestic chandeliers. Groups of elegantly dressed diners enjoy their meals at dark wood tables, creating a sophisticated and communal atmosphere of contemporary royalty." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIV76WS2BiMo7CanveXRrZL6FSBMVA0cunenIy9NVRFZOKH4YhRUHBGer1QkqrDaQB-954SsF_54ec_Y5LCxYIUh_a74M2XRPtlRBYp1wonz3wNXfGBPG-7sBgg1tEts6wMKGb1-5VBkd3H6rhKctf7u6NKcpbMedvo_EsOKhZlifItFC_wSWMY0rPlxKnxV6f5FRRvwO66PWLH4WoIxDVUQmXDcqG2A7Si5KfzD8BeNK4Rh6Pky6dpEsTECgTl-YkwNAX9RSDU20"/>
+</div>
+<div class="absolute -bottom-8 -right-8 w-48 h-48 bg-primary rounded-full flex items-center justify-center text-center p-4 border-8 border-surface-container transform rotate-12">
+<p class="text-on-primary font-headline-md text-[18px]">Est. 1987 in Indore</p>
+</div>
+</div>
+<div class="w-full lg:w-1/2">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">Khao, Piyo, Celebrate</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 leading-relaxed">
+                        At Rajwada Kitchen, we don't just serve food; we serve memories of the bustling streets of Indore. Our ambiance is a tribute to the city's architectural heritage, offering a space where time slows down.
+                    </p>
+<ul class="space-y-6 mb-12">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<div>
+<h5 class="font-bold text-on-surface">Royal Ambience</h5>
+<p class="text-on-surface-variant">Interiors inspired by the Rajwada Palace with modern comfort.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<div>
+<h5 class="font-bold text-on-surface">Purest Ingredients</h5>
+<p class="text-on-surface-variant">Authentic spices sourced directly from Malwa's traditional markets.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<div>
+<h5 class="font-bold text-on-surface">Warm Hospitality</h5>
+<p class="text-on-surface-variant">The 'Aatithya' spirit that treats every guest like royalty.</p>
+</div>
+</li>
+</ul>
+<a class="inline-flex items-center gap-3 bg-secondary text-on-secondary px-8 py-4 rounded-xl font-label-md hover:shadow-xl transition-all active:scale-95 group" href="#reserve">
+                        Book Your Table
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Voices of Our Guests</h2>
+<p class="text-on-surface-variant mt-2 font-body-md">Real stories from the table</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-[0_4px_24px_rgba(232,98,26,0.06)] border border-outline-variant/20">
+<div class="flex gap-1 mb-4 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md italic text-on-surface-variant mb-6">"The Dal Bafla here is identical to what my grandmother used to make. It's rare to find such authentic taste in a restaurant setting."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary">AK</div>
+<div>
+<p class="font-bold text-on-surface">Amit Kulkarni</p>
+<p class="text-xs text-on-surface-variant">Food Critic</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-[0_4px_24px_rgba(232,98,26,0.06)] border border-outline-variant/20">
+<div class="flex gap-1 mb-4 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md italic text-on-surface-variant mb-6">"Excellent service and a beautiful royal atmosphere. The Mawa Bati is a must-try. Truly the best Indori experience in town."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary">SJ</div>
+<div>
+<p class="font-bold text-on-surface">Sneha Jain</p>
+<p class="text-xs text-on-surface-variant">Traveler</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-[0_4px_24px_rgba(232,98,26,0.06)] border border-outline-variant/20">
+<div class="flex gap-1 mb-4 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md italic text-on-surface-variant mb-6">"The Garadu is so crispy and perfectly spiced. Reminds me of the winter nights at Sarafa. Highly recommend for any food lover."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary">RP</div>
+<div>
+<p class="font-bold text-on-surface">Rajat Pandey</p>
+<p class="text-xs text-on-surface-variant">Local Guide</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-section-gap bg-surface-container-high overflow-hidden" id="gallery">
+<div class="max-w-[100vw]">
+<div class="px-margin-desktop mb-12 flex justify-between items-end">
+<div>
+<span class="text-primary font-label-md uppercase tracking-widest block mb-4">The Visual Feast</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">From Our Kitchen to Your Heart</h2>
+</div>
+<div class="flex gap-4 mb-4">
+<button class="w-12 h-12 rounded-full border border-primary text-primary flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-primary text-primary flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex gap-6 overflow-x-auto px-margin-desktop pb-12 no-scrollbar scroll-smooth">
+<div class="min-w-[400px] h-[400px] rounded-2xl overflow-hidden shadow-lg group relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A cinematic, warm-toned food photograph of a diverse Indori breakfast platter on a rustic table. The focus is sharp on the steam rising from the Poha, with Jalebi glistening in the soft, morning sunlight filtering through a nearby window." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5lFO0iQhCZL2bn1_KnDBTO9q0BAY_IhjR8qQGO0cJPbeboR-JXhbNK_GjipFtQ33ow99G1pqL6WzwznvaAKj6RmLO2pnciXGzTq_JPcPIuFvccdPRMdJq3sO7i8Cl_YkhYNZn6cZS_7vrGPQ8WRvLbW1TiNXJ1-TC8o35X-E2CPE13hRj_uCfAdvo9vpWmb-4APBU6d-tVVD9ykmkW2NCDiqUdLbccKLRJckzIncIsiqW4KcRX3RxZ7OlXk_gxJlPjKeFwwFL4Gk"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+</div>
+<div class="min-w-[400px] h-[400px] rounded-2xl overflow-hidden shadow-lg group relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A close-up of a royal silver platter holding various Malwa delicacies like Sabudana Khichdi, Bhutte ka Kees, and Shrikhand. The lighting is sophisticated and directional, emphasizing the rich textures and golden hues of the traditional vegetarian cuisine." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR8F7Gzy4JGfA28_fXLXnRd175cf7MAPgpo12SZUtvVScy-UvGpKhnJu5858OGdyCld273S3Fhiirr9mQ1BJiWhxTW3FnDyLagVHH1VMJTqv3prfsnVs2dOFHoBG46THv09TQu-wYcLGHCNckxSOIsAIOxOukzGd7uz3x0z8Nr3EBYTJdMClO7pj9WoTrhUDZCN5SMlrZrLlWHQtfBkjZvCaU37T5SsNhTnx0t3j6CgKtyE43WDSFCXMuLlBnTn1_UD1La-atNlLI"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+</div>
+<div class="min-w-[400px] h-[400px] rounded-2xl overflow-hidden shadow-lg group relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A collection of Indian sweets like Gulab Jamun and Mawa Bati arranged on an ikat fabric runner. Candlelight flickers in the background, casting long, soft shadows and creating an intimate, festive, and warm atmosphere characteristic of a royal celebration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCI8-oqpqKeYvGwuCKsV2ECCDDDwvA2PIWykItE4ZEcvvImajM3LzMmqZIV834exzXaAx2qJckn6-Hdt8HUma1s5rpB5ozGiy1Sbeh7YSXkFwYiTBX93DNp4mQun0Fx7BDLeRVN52-tRyd7NE-btqbRKuBEqXszo3nKyhfqj11Dsaes5d5R0BE8Mz63tR67Ijopd1IYsftkKvtUQoO-gtJQpBWVKJzBqX-3-vTuCTwuw6VOR0o5QDkw3M4KdKK3hZBKMxBhu4Up-_8"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+</div>
+<div class="min-w-[400px] h-[400px] rounded-2xl overflow-hidden shadow-lg group relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A wide-angle interior shot of a dining hall with high ceilings, decorative jali work, and warm terracotta-colored walls. Waiters in traditional Indori attire move gracefully between tables, serving guests under the glow of ornate brass lamps." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIV76WS2BiMo7CanveXRrZL6FSBMVA0cunenIy9NVRFZOKH4YhRUHBGer1QkqrDaQB-954SsF_54ec_Y5LCxYIUh_a74M2XRPtlRBYp1wonz3wNXfGBPG-7sBgg1tEts6wMKGb1-5VBkd3H6rhKctf7u6NKcpbMedvo_EsOKhZlifItFC_wSWMY0rPlxKnxV6f5FRRvwO66PWLH4WoIxDVUQmXDcqG2A7Si5KfzD8BeNK4Rh6Pky6dpEsTECgTl-YkwNAX9RSDU20"/>
+<div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Reservation Banner -->
+<section class="py-20 bg-primary relative overflow-hidden" id="reserve">
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 10px 10px, white 2px, transparent 0); background-size: 40px 40px;"></div>
+<div class="max-w-container-max mx-auto px-margin-desktop relative z-10">
+<div class="flex flex-col md:flex-row items-center justify-between gap-10">
+<div class="text-center md:text-left">
+<h2 class="font-headline-lg text-headline-lg text-on-primary mb-4">Planning a special occasion?</h2>
+<p class="text-on-primary/80 font-body-lg">From family gatherings to royal celebrations, we host them all with Indori love.</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-6 items-center">
+<div class="text-on-primary text-center md:text-right">
+<p class="text-sm opacity-80 uppercase tracking-widest mb-1">Direct Line</p>
+<p class="text-2xl font-bold font-label-md">+91 731-2525-444</p>
+</div>
+<button class="bg-secondary text-on-secondary px-10 py-4 rounded-xl font-headline-md text-[20px] hover:bg-on-secondary-fixed transition-all active:scale-95 shadow-lg">Call Us Now</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-on-surface pt-20 pb-10">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="md:col-span-1">
+<div class="font-headline-lg text-headline-lg text-primary-fixed mb-6">RAJWADA KITCHEN</div>
+<p class="text-surface-variant/60 font-body-md mb-6">Preserving Indori Heritage through the art of authentic Malwa cuisine since 1987.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-surface-variant/20 flex items-center justify-center text-surface-variant/80 hover:text-primary-fixed hover:border-primary-fixed transition-all" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="w-10 h-10 rounded-full border border-surface-variant/20 flex items-center justify-center text-surface-variant/80 hover:text-primary-fixed hover:border-primary-fixed transition-all" href="#"><span class="material-symbols-outlined">language</span></a>
+<a class="w-10 h-10 rounded-full border border-surface-variant/20 flex items-center justify-center text-surface-variant/80 hover:text-primary-fixed hover:border-primary-fixed transition-all" href="#"><span class="material-symbols-outlined">public</span></a>
+</div>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Explore</h4>
+<ul class="space-y-4">
+<li><a class="text-surface-variant/60 hover:text-secondary-fixed transition-colors" href="#">Our Menu</a></li>
+<li><a class="text-surface-variant/60 hover:text-secondary-fixed transition-colors" href="#">Heritage Story</a></li>
+<li><a class="text-surface-variant/60 hover:text-secondary-fixed transition-colors" href="#">Private Dining</a></li>
+<li><a class="text-surface-variant/60 hover:text-secondary-fixed transition-colors" href="#">Catering</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Quick Links</h4>
+<ul class="space-y-4">
+<li><a class="text-surface-variant/60 hover:text-secondary-fixed transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-surface-variant/60 hover:text-secondary-fixed transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-surface-variant/60 hover:text-secondary-fixed transition-colors" href="#">Press Kit</a></li>
+<li><a class="text-surface-variant/60 hover:text-secondary-fixed transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Visit Us</h4>
+<p class="text-surface-variant/60 mb-4">44, Chhappan Dukan Area,<br/>Indore, Madhya Pradesh 452001</p>
+<p class="text-surface-variant/60">Open Daily: 8:00 AM - 11:00 PM</p>
+<div class="mt-6 flex items-center gap-2 text-primary-fixed">
+<span class="material-symbols-outlined">map</span>
+<a class="underline text-sm" href="#">Get Directions</a>
+</div>
+</div>
+</div>
+<div class="gold-divider mb-8"></div>
+<div class="flex flex-col md:flex-row justify-between items-center text-surface-variant/40 text-sm">
+<p>© 2024 Rajwada Kitchen. Preserving Indori Heritage.</p>
+<p>Designed with ❤️ for Malwa Culture</p>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll implementation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple intersection observer for fade-in animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body></html>
